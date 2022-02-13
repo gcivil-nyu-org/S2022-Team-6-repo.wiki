@@ -5,7 +5,7 @@
 
 
 
-### New York Times Datasource
+## New York Times Datasource
 New York Times Covid-19 Tracking Data has Metadata like Mask Usage, Cases on Colleges and Universities, Averages and Anomalies, Live Data, Percentage of people vaccinated, Historical and Open-source data. This will be the database for our application which will contain the data and will also serve as a database system
 
 ### Real Time Data Update
