@@ -1,12 +1,35 @@
-## High Level Context Diagram
+# High Level Context Diagram
 
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-6-repo/blob/3547f4d40042912253e740e82f378ccdf4ec836f/ContextDiagram.jpg)
 
-## Epics
+
+# User Personas
+
+## Circle Admin
+The circle admin will be managing the circles created by him. He will also be user of the product and use all the functionality any other user would use. The operations that he can perform are
+* Invite people to the circle
+* Monitor number of cases in his areas. 
+* Self report the location he visited
+
+## User
+The user of our product are the residents of New State. Our users can be categorized into sub groups like Students, Employees, and Friends and Family.
+* The students can track number of Covid cases in their colleges and universities.
+* The employees can be a part of their organization circle and get Covid related updates of their organization
+* The friends and family can track the people whom they have been in contact with and receive alerts if they are exposed to Covid.
+
+## Admin
+The administrator of the website will have below responsibilities 
+* The admin will send alerts to the user who have been exposed to Covid.
+* Monitor Covid cases surge in New York State.
+* Authenticate users data while user signing up for the website.
+* Provide support to users if they encounter any problem while accessing the website.
+
 
 ## New York Times Datasource
 New York Times Covid-19 Tracking Data has Metadata like Mask Usage, Cases on Colleges and Universities, Averages and Anomalies, Live Data, Percentage of people vaccinated, Historical and Open-source data. This will be the database for our application which will contain the data and will also serve as a database system
+
+# Epics
 
 ## Real Time Data Update
 The data which is given as an input to the application will update in realtime into the database system. For eg if a user updates their vaccination status, locations, etc it will be updated into the database in real time.
