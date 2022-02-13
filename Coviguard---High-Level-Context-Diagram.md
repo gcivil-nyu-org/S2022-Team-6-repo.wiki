@@ -11,7 +11,7 @@ New York Times Covid-19 Tracking Data has Metadata like Mask Usage, Cases on Col
 ## Real Time Data Update
 The data which is given as an input to the application will update in realtime into the database system. For eg if a user updates their vaccination status, locations, etc it will be updated into the database in real time.
 
-## Access management
+## Access Management
 As a circle admin will be able to add users into a circle upon invitation. A circle admin can moderate posts. Circle admin can allow users from a particular circle to get access to the information, but not show it to other circles. For Example: if a workspace circle requires users to share vax status, users will need to allow that, but can decline to show it to other circles.
 
 ## Circle
@@ -30,14 +30,31 @@ Circles conveniently allows people within the same bubble of interaction to be g
 ## Self-tracking
 As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people on the basis of safety/vulnerability.
 
+* As a user, I want to keep a track of where I have been within the last few days.
+* As a user, I want to track which users in a specific circle I have been in contact with within the last few days.
+
 ## Monitoring
 With the shift to offline activities, it is important to ensure the safety of the circle that gets involved with on a day-to-day basis, which means there is a need to evaluate if you are at risk, which in turn could put someone in your circle at risk, to keep a check on this we have Monitoring which lets us evaluate the safety of a person, and thereby ensuring the safety of the circle and everyone overall.
+
+* As a user, I want to select the graph which best suits my needs.
 
 ## Alerts
 The alerts functionality will be monitoring the users based on their places visited and people they have met. If the places they have visited have high covid cases or the person they have visited is tested positive, then the application will send an alert to the user warning him about the same. 
 
-## User management
+* As a user, I want to receive alerts if anyone I met in the last few days was at risk when I met them.
+* As a user, I want to receive alerts when a location I visited was at high risk.
+
+## User Management
 The administrator will be performing basic user authentication and user management operations like validating user email, user vax pass. Other operations like tracking the user's location, sending him alerts, managing the chatbot of a particular circle, managing circles, etc will be provided by the administrator.
+
+* As a user, I want to sign up for the application.
+* As an administrator, I want to record the signup request of the user.
+* As a user, I want to upload my personal information like where I want to live, where I work, and my vaccination status.
+* As an administrator, I want to keep a record of the personal information as given by the user.
 
 ## User Support
 As the name suggests, the administrator will provide basic user support like managing user queries, getting users aquatinted with the website. 
+
+* As a user, I want all my problems to be fixed using the FAQ page.
+* As a user, I want to contact user support if I am facing a problem with the application.
+* As an administrator, I want to make it easy for the users to contact user support.
