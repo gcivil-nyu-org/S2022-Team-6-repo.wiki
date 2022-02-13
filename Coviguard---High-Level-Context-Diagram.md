@@ -50,7 +50,7 @@ Circles conveniently allows people within the same bubble of interaction to be g
 * As a user, I want to receive alerts if any user in my circle is at high risk.
 * As a user, I want to interact with chatbots to get answers to circle specific questions.
 
-## Self-tracking
+## Self Tracking
 As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people on the basis of safety/vulnerability.
 
 * As a user, I want to keep a track of where I have been within the last few days.
