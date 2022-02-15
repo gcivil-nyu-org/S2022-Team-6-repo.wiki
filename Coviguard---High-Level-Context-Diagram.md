@@ -1,4 +1,4 @@
-# High Level Context Diagram
+# High-Level Context Diagram
 
 
 ![](https://github.com/gcivil-nyu-org/S2022-Team-6-repo/blob/3547f4d40042912253e740e82f378ccdf4ec836f/ContextDiagram.jpg)
@@ -11,12 +11,12 @@ The circle admin will be managing the circles created by him. He will also be a 
 
 * Invite people to the circle
 * Monitor the number of cases in his/her location. 
-* Self report the location visited
+* Self-report the location visited
 
 ## User
-The user of our product are the residents of New York State. Our users can be categorized into subgroups like Students, Employees, and Friends and Families.
+The user of our product is the residents of New York State. Our users can be categorized into subgroups like Students, Employees, and Friends and Families.
 
-* Students can track number of Covid cases in their colleges and universities.
+* Students can track the number of Covid cases in their colleges and universities.
 * The employees can be a part of their organization circle and get Covid related updates of their organization
 * The friends and family can track the people whom they have been in contact with and receive alerts if they are exposed to Covid.
 
@@ -33,10 +33,10 @@ New York Times Covid-19 Tracking Data has Metadata like Mask Usage, Cases on Col
 
 # Epics
 
-## Real Time Data Update
-The data which is given as an input to the application will update in real time into the database system. For eg if a user updates their vaccination status, locations, etc. it will be updated into the database in real time.
+## Real-Time Data Update
+The data which is given as an input to the application will update in real-time into the database system. For eg if a user updates their vaccination status, locations, etc. it will be updated into the database in real-time.
 
-* As a user, I should be able to access real time data. 
+* As a user, I should be able to access real-time data. 
 
 ## Access Management
 A circle admin will be able to add users into a circle upon invitation. They will allow users from a particular circle to get access to the information, but not show it to other circles. For Example: if a workspace circle requires users to share vax status, users will need to allow that, but can decline to show it to other circles.
@@ -45,7 +45,7 @@ A circle admin will be able to add users into a circle upon invitation. They wil
 * As a user, I should be able to accept or decline circle policies. 
 
 ## Circle
-Circles conveniently allow people within the same bubble of interaction to be grouped together at one place, providing easy tracking and monitoring functionalities for the people within that group. Circle administrators can enforce their own level of mandates within a circle, and are also responsible for managing people in them.
+Circles conveniently allow people within the same bubble of interaction to be grouped in one place, providing easy tracking and monitoring functionalities for the people within that group. Circle administrators can enforce their level of mandates within a circle and are also responsible for managing people in them.
 
 * As a user, I want to create circles.
 * As a circle admin, I want to invite users to join my circle.
@@ -58,7 +58,7 @@ Circles conveniently allow people within the same bubble of interaction to be gr
 * As a user, I want to interact with chatbots to get answers to circle specific questions.
 
 ## Self Tracking
-As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people on the basis of safety/vulnerability.
+As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people based on safety/vulnerability.
 
 * As a user, I want to keep a track of where I have been within the last few days.
 * As a user, I want to track which users in a specific circle I have been in contact with within the last few days.
@@ -68,8 +68,8 @@ With the shift to offline activities, it is important to ensure the safety of th
 
 * As a user, I want to select the graph which best suits my needs.
 * As a user, I want to monitor cases around my home and workplace.
-* As a user, I should be able to forecast COVID cases in order to plan ahead.
-* As a user, I should be able to visualize covid data in an interactive manner. 
+* As a user, I should be able to forecast COVID cases to plan.
+* As a user, I should be able to visualize covid data interactively. 
 
 ## Alerts
 The alerts functionality will be monitoring the users based on their places visited and people they have met. If the places they have visited have high covid cases or the person they have visited is tested positive, then the application will send an alert to the user warning him about the same. 
