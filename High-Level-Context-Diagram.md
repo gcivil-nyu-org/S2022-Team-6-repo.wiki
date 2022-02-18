@@ -1,7 +1,7 @@
 # High-Level Context Diagram
 
 
-![](https://github.com/gcivil-nyu-org/S2022-Team-6-repo/blob/3547f4d40042912253e740e82f378ccdf4ec836f/ContextDiagram.jpg)
+![](https://github.com/gcivil-nyu-org/S2022-Team-6-repo/blob/develop/ContextDiagram.png)
 
 
 # User Personas
@@ -38,13 +38,13 @@ The data which is given as an input to the application will update in real-time 
 
 * As a user, I should be able to access real-time data. 
 
-## Access Management
+## Attaching Policies 
 A circle admin will be able to add users into a circle upon invitation. They will allow users from a particular circle to get access to the information, but not show it to other circles. For Example: if a workspace circle requires users to share vax status, users will need to allow that, but can decline to show it to other circles.
 
 * As an admin, I should be able to set access management policies for each circle.
 * As a user, I should be able to accept or decline circle policies. 
 
-## Circle
+## Create/Join Circles
 Circles conveniently allow people within the same bubble of interaction to be grouped in one place, providing easy tracking and monitoring functionalities for the people within that group. Circle administrators can enforce their level of mandates within a circle and are also responsible for managing people in them.
 
 * As a user, I want to create circles.
@@ -57,13 +57,13 @@ Circles conveniently allow people within the same bubble of interaction to be gr
 * As a user, I want to receive alerts if any user in my circle is at high risk.
 * As a user, I want to interact with chatbots to get answers to circle specific questions.
 
-## Self Tracking
+## Self Track
 As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people based on safety/vulnerability.
 
 * As a user, I want to keep a track of where I have been within the last few days.
 * As a user, I want to track which users in a specific circle I have been in contact with within the last few days.
 
-## Monitoring
+## Monitor Cases 
 With the shift to offline activities, it is important to ensure the safety of the circle that gets involved with on a day-to-day basis, which means there is a need to evaluate if you are at risk, which in turn could put someone in your circle at risk, to keep a check on this we have Monitoring which lets us evaluate the safety of a person, and thereby ensuring the safety of the circle and everyone overall.
 
 * As a user, I want to select the graph which best suits my needs.
@@ -71,7 +71,7 @@ With the shift to offline activities, it is important to ensure the safety of th
 * As a user, I should be able to forecast COVID cases to plan.
 * As a user, I should be able to visualize covid data interactively. 
 
-## Alerts
+## Alert Users
 The alerts functionality will be monitoring the users based on their places visited and people they have met. If the places they have visited have high covid cases or the person they have visited is tested positive, then the application will send an alert to the user warning him about the same. 
 
 * As a user, I want to receive alerts if anyone I met in the last few days was at risk when I met them.
