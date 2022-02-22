@@ -36,26 +36,26 @@ New York Times Covid-19 Tracking Data has Metadata like Mask Usage, Cases on Col
 ## Real-Time Data Update
 The data which is given as an input to the application will update in real-time into the database system. For eg if a user updates their vaccination status, locations, etc. it will be updated into the database in real-time.
 
-* As a user, I should be able to access real-time data. 
+* As a user, I should be able to access real-time data so that I can plan ahead and receive alerts if I am at risk.
 
 ## Attaching Policies 
 A circle admin will be able to add users into a circle upon invitation. They will allow users from a particular circle to get access to the information, but not show it to other circles. For Example: if a workspace circle requires users to share vax status, users will need to allow that, but can decline to show it to other circles.
 
-* As an admin, I should be able to set access management policies for each circle.
-* As a user, I should be able to accept or decline circle policies. 
+* As an admin, I should be able to set access management policies for each circle so that objective of the circle is satisfied.
+* As a user, I should be able to accept or decline circle policies so that I don't share sensitive information with someone I don't want to. 
 
 ## Create/Join Circles
 Circles conveniently allow people within the same bubble of interaction to be grouped in one place, providing easy tracking and monitoring functionalities for the people within that group. Circle administrators can enforce their level of mandates within a circle and are also responsible for managing people in them.
 
-* As a user, I want to create circles.
-* As a circle admin, I want to invite users to join my circle.
-* As a circle admin, I want to accept join requests of other users.
-* As a circle admin, I want to attach specific policies to my circle.
-* As a circle admin, I want to remove certain users from my circle.
-* As a user, I want to send a join request to circle admin.
-* As a user, I want to self-report if I met anyone in a specific circle in the last few days.
-* As a user, I want to receive alerts if any user in my circle is at high risk.
-* As a user, I want to interact with chatbots to get answers to circle specific questions.
+* As a user, I want to create circles so that I can add other users to them.
+* As a circle admin, I want to attach specific policies to my circle so that it satisfies the circle objective.
+* As a circle admin, I want to invite users to join my circle so that all the users in the circle can interact with each other.
+* As a circle admin, I want to accept join requests of other users so that users can be added to the circle.
+* As a circle admin, I want to remove certain users from my circle so that I can manage the circle as needed.
+* As a user, I want to send a join request to circle admin so that I can join a particular circle.
+* As a user, I want to self-report if I met anyone in a specific circle in the last few days so that I can receive an alert if that user is at risk.
+* As a user, I want to receive alerts if any user in my circle is at high risk so that I can take the necessary precautions.
+* As a user, I want to interact with chatbots so that I can get answers to circle-specific questions.
 
 ## Self Track
 As the name suggests it allows a person to report the places they have visited over a day, this would then be used for further downstream monitoring and forecasting, which would help us classify people based on safety/vulnerability.
