@@ -74,8 +74,8 @@ With the shift to offline activities, it is important to ensure the safety of th
 ## Alert Users
 The alerts functionality will be monitoring the users based on their places visited and people they have met. If the places they have visited have high covid cases or the person they have visited is tested positive, then the application will send an alert to the user warning him about the same. 
 
-* As a user, I want to receive alerts if anyone I met in the last few days was at risk when I met them.
-* As a user, I want to receive alerts when a location I visited was at high risk.
+* As a user, I want to receive alerts if anyone I met in the last few days was at risk when I met them so that I can receive alerts if I am at risk.
+* As a user, I want to receive alerts when a location I visited was at high risk so that I can receive alerts if I am at risk.
 
 ## User Management
 The administrator will be performing basic user authentication and user management operations like validating user email, user vax pass. Other operations like tracking the user's location, sending him alerts, managing the chatbot of a particular circle, managing circles, etc will be provided by the administrator.
