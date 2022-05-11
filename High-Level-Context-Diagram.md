@@ -1,8 +1,6 @@
 # High-Level Context Diagram
 
-
-![](https://github.com/gcivil-nyu-org/S2022-Team-6-repo/blob/develop/ContextDiagram.png)
-
+![ContextDiagram](https://user-images.githubusercontent.com/86052891/167953514-4b921592-9e97-4360-8075-8e4f3e1f383d.png)
 
 # User Personas
 
